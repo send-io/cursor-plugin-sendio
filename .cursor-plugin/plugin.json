@@ -1,0 +1,19 @@
+{
+  "name": "sendio",
+  "version": "1.0.0",
+  "description": "send.io in your editor: sign in with send.io, then send email, check domain setup and debug delivery.",
+  "author": {
+    "name": "send.io"
+  },
+  "homepage": "https://developer.send.io/docs/mcp",
+  "repository": "https://github.com/send-io/cursor-plugin-sendio",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "send.io",
+    "sendio",
+    "mcp",
+    "transactional-email"
+  ],
+  "logo": "assets/logo.svg"
+}

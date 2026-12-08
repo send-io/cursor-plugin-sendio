@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sendio": {
+      "url": "https://api.send.io/mcp"
+    }
+  }
+}
